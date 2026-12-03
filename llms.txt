@@ -2,6 +2,8 @@
 
 > Rust implementation of a public daily seed derived from the first Bitcoin block of the UTC day.
 
+Needs: Rust 1.71+. The default build needs no network, account, money or Nostr; the optional fetch feature makes HTTPS requests to two public Bitcoin block explorers.
+
 ## Documentation
 
 - [Usage and assumptions](https://github.com/forgesworn/blockseed/blob/main/README.md): Verify headers locally, use the optional explorer fetcher or supply your own source.

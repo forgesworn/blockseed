@@ -7,6 +7,8 @@ and nobody can choose the seed cheaply: the miner who finds the daily block coul
 hope for a different one, but only by giving up the block reward (about 3.1 BTC plus fees). The block is read from a public block explorer,
 but every header is verified locally before it is used.
 
+**Needs:** Rust 1.71+. The default build needs no network, account, money or Nostr; the optional fetch feature makes HTTPS requests to two public Bitcoin block explorers.
+
 ## The rule
 
 Header timestamps are not in height order, so "the first block of the day" needs a precise
