@@ -21,7 +21,7 @@ fetch = ["dep:ureq", "dep:serde_json"]
 sha2 = "0.11"
 serde_json = { version = "1", optional = true }
 # ureq 2.x speaks rustls with the bundled webpki roots. No native-tls, no openssl.
-ureq = { version = "2.12", default-features = false, features = ["tls"], optional = true }
+ureq = { version = "3.6", default-features = false, features = ["tls"], optional = true }
 
 [[example]]
 name = "today"
